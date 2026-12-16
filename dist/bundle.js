@@ -1,0 +1,1 @@
+(()=>{var o={393(){console.log("app worked")}};const t={};function r(s){const e=t[s];if(void 0!==e)return e.exports;const n=t[s]={exports:{}};return o[s](n,n.exports,r),n.exports}(()=>{"use strict";r(393)})()})();
